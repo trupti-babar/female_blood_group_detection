@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="detect-container">
+
+    <div class="glass-card detect-card">
+
+        <h1>Female Blood Group Detection</h1>
+
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+
+            <div class="form-grid">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="number" name="age" placeholder="Age" required>
+                <input type="text" value="Female" readonly>
+                <input type="text" name="phone" placeholder="Contact Number" required>
+            </div>
+
+            <textarea name="address" placeholder="Address"></textarea>
+
+            <div class="upload-box">
+                <input type="file" name="fingerprint" required>
+                <p>Drag fingerprint image here</p>
+                <span>Supported: JPG, PNG, BMP</span>
+            </div>
+
+            <button class="analyze-btn" type="submit">
+                Analyze Fingerprint
+            </button>
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#06142d;
+    color:white;
+    min-height:100vh;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background:#07172f;
+    align-items:center;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.logo{
+    font-weight:700;
+    font-size:22px;
+}
+
+.login-container,
+.detect-container,
+.report-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:90vh;
+}
+
+.glass-card{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 0 30px rgba(0,255,255,0.2);
+}
+
+.login-container .glass-card{
+    width:400px;
+}
+
+input,
+textarea{
+    width:100%;
+    margin-top:15px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:rgba(255,255,255,0.12);
+    color:white;
+}
+
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    background:#28b6ff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 20px #28b6ff;
+}
+
+
+.hero-section{
+    padding:60px;
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.feature-card{
+    width:320px;
+    padding:30px;
+    border-radius:25px;
+    color:white;
+    box-shadow:0 0 25px rgba(255,255,255,0.1);
+}
+
+
+.red{
+    background:linear-gradient(135deg,#ff416c,#ff4b2b);
+}
+
+.green{
+    background:linear-gradient(135deg,#11998e,#38ef7d);
+}
+
+.blue{
+    background:linear-gradient(135deg,#396afc,#2948ff);
+}
+
+.detect-card{
+    width:800px;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.upload-box{
+    margin-top:25px;
+    border:2px dashed rgba(255,255,255,0.3);
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+}
+
+.upload-box p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.analyze-btn{
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+.report-card{
+    width:900px;
+}
+
+.report-grid{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+    gap:40px;
+}
+
+.result-box{
+    text-align:center;
+}
+
+.progress-bar{
+    width:250px;
+    height:18px;
+    background:rgba(255,255,255,0.2);
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:15px;
+}
+
+.progress{
+    height:100%;
+    background:#00f7ff;
+}
